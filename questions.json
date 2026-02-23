@@ -1,0 +1,1021 @@
+[
+  {
+    "id": 1,
+    "pertanyaan": "Sebelum berangkat sekolah, Dina selalu merapikan tempat tidurnya. Mengapa kebiasaan ini baik?",
+    "pilihan": {
+      "A": "Agar kamarnya terlihat rapi",
+      "B": "Agar bisa tidur lebih lama",
+      "C": "Agar tidak perlu belajar"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 2,
+    "pertanyaan": "Budi membaca label pada bungkus makanan. Informasi apa yang dapat ia temukan?",
+    "pilihan": {
+      "A": "Warna kesukaan pembuatnya",
+      "B": "Tanggal kedaluwarsa",
+      "C": "Nama hewan peliharaan"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 3,
+    "pertanyaan": "Di sekolah, guru meminta siswa berbaris. Mengapa siswa harus berbaris dengan rapi?",
+    "pilihan": {
+      "A": "Agar cepat pulang",
+      "B": "Agar kelas menjadi gaduh",
+      "C": "Agar tertib dan aman"
+    },
+    "jawaban": "C"
+  },
+  {
+    "id": 4,
+    "pertanyaan": "Rina ingin membuat jus mangga. Apa yang harus ia lakukan terlebih dahulu?",
+    "pilihan": {
+      "A": "Menyalakan televisi",
+      "B": "Mengupas dan memotong mangga",
+      "C": "Mengambil buku cerita"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 5,
+    "pertanyaan": "Cerita: 'Andi melihat kucing kecil kedinginan di depan rumah. Ia segera mengambil selimut kecil dan menutupinya.' Apa sikap Andi?",
+    "pilihan": {
+      "A": "Peduli",
+      "B": "Malas",
+      "C": "Acuh"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 6,
+    "pertanyaan": "Saat lampu merah menyala, kendaraan harus...",
+    "pilihan": {
+      "A": "Berjalan cepat",
+      "B": "Berhenti",
+      "C": "Membunyikan klakson"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 7,
+    "pertanyaan": "Cerita: 'Sebelum ujian dimulai, Lala membaca ulang catatannya.' Apa tujuan Lala?",
+    "pilihan": {
+      "A": "Agar makin siap",
+      "B": "Agar mengantuk",
+      "C": "Agar tidak ikut ujian"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 8,
+    "pertanyaan": "Mengapa kita harus mencuci tangan sebelum makan?",
+    "pilihan": {
+      "A": "Agar tangan wangi",
+      "B": "Agar makanan lebih enak",
+      "C": "Agar kuman hilang"
+    },
+    "jawaban": "C"
+  },
+  {
+    "id": 9,
+    "pertanyaan": "Cerita: 'Ayah membeli sayur segar di pasar pagi.' Apa arti kata 'segar'?",
+    "pilihan": {
+      "A": "Sudah lama",
+      "B": "Masih baru",
+      "C": "Rusak"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 10,
+    "pertanyaan": "Lina menemukan sampah di halaman sekolah. Apa yang sebaiknya ia lakukan?",
+    "pilihan": {
+      "A": "Membuangnya ke tempat sampah",
+      "B": "Menyembunyikannya",
+      "C": "Meninggalkannya"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 11,
+    "pertanyaan": "Cerita: 'Ketika hujan turun, Seno segera menutup jendela.' Mengapa ia melakukan itu?",
+    "pilihan": {
+      "A": "Agar angin masuk",
+      "B": "Agar air hujan tidak masuk",
+      "C": "Agar ruangan gelap"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 12,
+    "pertanyaan": "Buku bergambar cocok untuk...",
+    "pilihan": {
+      "A": "Anak-anak",
+      "B": "Orang tidur",
+      "C": "Hewan peliharaan"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 13,
+    "pertanyaan": "Cerita: 'Ibu memasak nasi dengan rice cooker.' Alat apa yang digunakan ibu?",
+    "pilihan": {
+      "A": "Mesin cuci",
+      "B": "Rice cooker",
+      "C": "Televisi"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 14,
+    "pertanyaan": "Nina selalu membaca buku sebelum tidur. Kebiasaan ini bermanfaat karena...",
+    "pilihan": {
+      "A": "Menambah pengetahuan",
+      "B": "Membuat cepat lapar",
+      "C": "Membuat lampu padam"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 15,
+    "pertanyaan": "Cerita: 'Seekor burung kecil terjebak di teras. Amir membuka pintu agar burung bisa keluar.' Sikap Amir adalah...",
+    "pilihan": {
+      "A": "Suka menolong",
+      "B": "Ceroboh",
+      "C": "Tidak peduli"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 16,
+    "pertanyaan": "Ketika membaca, kita harus...",
+    "pilihan": {
+      "A": "Di tempat yang terang",
+      "B": "Sambil berlari",
+      "C": "Dalam gelap"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 17,
+    "pertanyaan": "Cerita: 'Adi lupa membawa bekal. Bimo membagi rotinya.' Apa nilai yang dapat dipelajari?",
+    "pilihan": {
+      "A": "Iri",
+      "B": "Berbagi",
+      "C": "Marah"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 18,
+    "pertanyaan": "Mengapa kita harus tidur cukup?",
+    "pilihan": {
+      "A": "Agar tubuh segar",
+      "B": "Agar tidak sekolah",
+      "C": "Agar lapar"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 19,
+    "pertanyaan": "Cerita: 'Ibu guru meminta siswa menulis nama di buku baru.' Mengapa nama penting?",
+    "pilihan": {
+      "A": "Agar tidak tertukar",
+      "B": "Agar warnanya berubah",
+      "C": "Agar buku cepat habis"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 20,
+    "pertanyaan": "Jika kita melihat tanda 'Dilarang merokok', itu artinya...",
+    "pilihan": {
+      "A": "Boleh merokok",
+      "B": "Tidak boleh merokok",
+      "C": "Wajib merokok"
+    },
+    "jawaban": "B"
+  },
+
+  {
+    "id": 21,
+    "pertanyaan": "Cerita: 'Tono membaca buku tentang planet.' Buku itu berisi tentang...",
+    "pilihan": {
+      "A": "Makanan",
+      "B": "Angkasa",
+      "C": "Musik"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 22,
+    "pertanyaan": "Mengapa kita harus antri?",
+    "pilihan": {
+      "A": "Agar tertib",
+      "B": "Agar cepat marah",
+      "C": "Agar berebut"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 23,
+    "pertanyaan": "Cerita: 'Kakek menanam bunga setiap pagi.' Apa hobi kakek?",
+    "pilihan": {
+      "A": "Memasak",
+      "B": "Berkebun",
+      "C": "Menyanyi"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 24,
+    "pertanyaan": "Mengapa kita membaca petunjuk permainan sebelum bermain?",
+    "pilihan": {
+      "A": "Agar tahu cara bermain",
+      "B": "Agar menang terus",
+      "C": "Agar tidak bermain"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 25,
+    "pertanyaan": "Cerita: 'Sebuah balon pecah dan membuat Tia terkejut.' Apa yang terjadi?",
+    "pilihan": {
+      "A": "Balon meledak",
+      "B": "Balon terbang",
+      "C": "Balon membesar"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 26,
+    "pertanyaan": "Budi menyalakan lampu saat malam hari. Mengapa?",
+    "pilihan": {
+      "A": "Agar bisa melihat dengan jelas",
+      "B": "Agar panas",
+      "C": "Agar mengantuk"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 27,
+    "pertanyaan": "Cerita: 'Ibu membeli roti, susu, dan telur di minimarket.' Barang tersebut disebut...",
+    "pilihan": {
+      "A": "Makanan",
+      "B": "Mainan",
+      "C": "Pakaian"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 28,
+    "pertanyaan": "Mengapa kita harus membuang sampah di tempatnya?",
+    "pilihan": {
+      "A": "Agar lingkungan bersih",
+      "B": "Agar banyak sampah",
+      "C": "Agar bau"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 29,
+    "pertanyaan": "Cerita: 'Ayah menyiram tanaman setiap sore.' Apa yang terjadi pada tanaman?",
+    "pilihan": {
+      "A": "Menjadi layu",
+      "B": "Tetap hidup",
+      "C": "Menjadi kering"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 30,
+    "pertanyaan": "Kita membaca peta agar...",
+    "pilihan": {
+      "A": "Tidak tersesat",
+      "B": "Cepat lapar",
+      "C": "Bisa tidur"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 31,
+    "pertanyaan": "Cerita: 'Riko kehilangan pensilnya. Ia mencari ke seluruh kelas.' Apa tujuan Riko?",
+    "pilihan": {
+      "A": "Mencari pensil",
+      "B": "Membuat gaduh",
+      "C": "Mencari makanan"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 32,
+    "pertanyaan": "Mengapa kita harus membaca aturan sebelum melakukan olahraga?",
+    "pilihan": {
+      "A": "Agar bermain aman",
+      "B": "Agar malas bergerak",
+      "C": "Agar tidak ikut"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 33,
+    "pertanyaan": "Cerita: 'Ibu guru mengajak siswa berdiskusi.' Apa arti berdiskusi?",
+    "pilihan": {
+      "A": "Diam saja",
+      "B": "Berbicara bersama",
+      "C": "Berlari-lari"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 34,
+    "pertanyaan": "Sebelum tidur, kita harus...",
+    "pilihan": {
+      "A": "Mencuci tangan",
+      "B": "Mematikan lampu",
+      "C": "Makan cokelat"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 35,
+    "pertanyaan": "Cerita: 'Dewi membawa payung meskipun cuaca cerah. Ia takut hujan tiba-tiba turun.' Sikap Dewi adalah...",
+    "pilihan": {
+      "A": "Kurang persiapan",
+      "B": "Berhati-hati",
+      "C": "Ceroboh"
+    },
+    "jawaban": "B"
+  },
+
+  {
+    "id": 36,
+    "pertanyaan": "Dona berhenti membaca karena matanya lelah. Apa yang harus ia lakukan?",
+    "pilihan": {
+      "A": "Istirahat sejenak",
+      "B": "Membaca lebih cepat",
+      "C": "Membaca sambil berlari"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 37,
+    "pertanyaan": "Cerita: 'Sebuah kapal layar bergerak perlahan di danau.' Dimana kapal itu berada?",
+    "pilihan": {
+      "A": "Di air",
+      "B": "Di darat",
+      "C": "Di langit"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 38,
+    "pertanyaan": "Kita menggunakan helm saat naik motor untuk...",
+    "pilihan": {
+      "A": "Gaya-gayaan",
+      "B": "Keselamatan",
+      "C": "Bersenang-senang"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 39,
+    "pertanyaan": "Cerita: 'Mira menyalakan kipas angin.' Tujuan Mira adalah...",
+    "pilihan": {
+      "A": "Membuat ruangan lebih sejuk",
+      "B": "Mengusir nyamuk",
+      "C": "Mengumpulkan debu"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 40,
+    "pertanyaan": "Ketika membaca buku cerita, kita harus...",
+    "pilihan": {
+      "A": "Memahami isi cerita",
+      "B": "Melipat semua halaman",
+      "C": "Menggambar di setiap halaman"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 41,
+    "pertanyaan": "Cerita: 'Fira memetik jeruk yang sudah matang.' Apa arti 'matang'?",
+    "pilihan": {
+      "A": "Belum tumbuh",
+      "B": "Siap dipanen",
+      "C": "Tidak berwarna"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 42,
+    "pertanyaan": "Mengapa kita harus membawa bekal sehat ke sekolah?",
+    "pilihan": {
+      "A": "Agar tidak jajan sembarangan",
+      "B": "Agar cepat pulang",
+      "C": "Agar tidak bermain"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 43,
+    "pertanyaan": "Cerita: 'Eko melihat petunjuk arah di taman kota.' Petunjuk arah membantu untuk...",
+    "pilihan": {
+      "A": "Tersesat",
+      "B": "Menemukan jalan",
+      "C": "Berlari lebih cepat"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 44,
+    "pertanyaan": "Sebelum menyeberang jalan, kita harus...",
+    "pilihan": {
+      "A": "Melihat kanan dan kiri",
+      "B": "Berlari saja",
+      "C": "Membaca buku"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 45,
+    "pertanyaan": "Cerita: 'Ibu memandikan adik menggunakan air hangat.' Mengapa air hangat digunakan?",
+    "pilihan": {
+      "A": "Agar nyaman",
+      "B": "Agar sedingin es",
+      "C": "Agar adik tidak suka"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 46,
+    "pertanyaan": "Mengapa kita harus merapikan meja belajar?",
+    "pilihan": {
+      "A": "Agar mudah mencari barang",
+      "B": "Agar barang hilang",
+      "C": "Agar berantakan"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 47,
+    "pertanyaan": "Cerita: 'Tania lupa membawa penggaris. Guru memintanya meminjam dari teman.' Apa sikap baik Tania?",
+    "pilihan": {
+      "A": "Meminjam dengan sopan",
+      "B": "Mengambil tanpa izin",
+      "C": "Marah-marah"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 48,
+    "pertanyaan": "Kita menggunakan kotak P3K untuk...",
+    "pilihan": {
+      "A": "Mengobati luka ringan",
+      "B": "Menyimpan makanan",
+      "C": "Mewarnai buku"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 49,
+    "pertanyaan": "Cerita: 'Tono mendengar suara keras dari dapur.' Suara keras disebut...",
+    "pilihan": {
+      "A": "Bising",
+      "B": "Hening",
+      "C": "Sunyi"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 50,
+    "pertanyaan": "Jika kita menanam pohon, maka...",
+    "pilihan": {
+      "A": "Udara menjadi lebih segar",
+      "B": "Langit menjadi gelap",
+      "C": "Rumah jadi panas"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 51,
+    "pertanyaan": "Cerita: 'Dani menonton film kartun bersama adiknya.' Film kartun termasuk...",
+    "pilihan": {
+      "A": "Animasi",
+      "B": "Buku teks",
+      "C": "Koran"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 52,
+    "pertanyaan": "Mengapa kita harus menjaga hewan peliharaan?",
+    "pilihan": {
+      "A": "Agar hewan tetap sehat",
+      "B": "Agar hewan lari",
+      "C": "Agar hewan marah"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 53,
+    "pertanyaan": "Cerita: 'Salsa menjemur pakaian basah di luar.' Apa tujuan menjemur pakaian?",
+    "pilihan": {
+      "A": "Agar cepat kering",
+      "B": "Agar semakin basah",
+      "C": "Agar tidak bersih"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 54,
+    "pertanyaan": "Ketika lampu padam, kita bisa menggunakan...",
+    "pilihan": {
+      "A": "Lilin",
+      "B": "Kipas angin",
+      "C": "Televisi"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 55,
+    "pertanyaan": "Cerita: 'Ayah memperbaiki sepeda Riko.' Apa yang dilakukan ayah?",
+    "pilihan": {
+      "A": "Memperbaiki",
+      "B": "Membeli baru",
+      "C": "Membuangnya"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 56,
+    "pertanyaan": "Kita memakai masker untuk...",
+    "pilihan": {
+      "A": "Mencegah penyakit",
+      "B": "Bernyanyi",
+      "C": "Menari"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 57,
+    "pertanyaan": "Cerita: 'Lia menuliskan daftar belanja di kertas.' Mengapa daftar dibuat?",
+    "pilihan": {
+      "A": "Agar tidak lupa",
+      "B": "Agar boros",
+      "C": "Agar bingung"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 58,
+    "pertanyaan": "Watak tokoh baik adalah...",
+    "pilihan": {
+      "A": "Suka menolong",
+      "B": "Suka mencubit",
+      "C": "Suka membentak"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 59,
+    "pertanyaan": "Cerita: 'Kancing baju Dani terlepas.' Apa yang harus dilakukan?",
+    "pilihan": {
+      "A": "Dijahit kembali",
+      "B": "Dibuang",
+      "C": "Disembunyikan"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 60,
+    "pertanyaan": "Kita menutup mulut saat batuk supaya...",
+    "pilihan": {
+      "A": "Tidak menyebarkan kuman",
+      "B": "Bisa bernyanyi",
+      "C": "Bisa minum"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 61,
+    "pertanyaan": "Cerita: 'Timo terjatuh saat bermain bola, temannya segera membantunya.' Sikap temannya adalah...",
+    "pilihan": {
+      "A": "Arogan",
+      "B": "Peduli",
+      "C": "Sombong"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 62,
+    "pertanyaan": "Mengapa kita harus membaca jadwal pelajaran?",
+    "pilihan": {
+      "A": "Agar membawa buku yang tepat",
+      "B": "Agar tidak sekolah",
+      "C": "Agar tersesat"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 63,
+    "pertanyaan": "Cerita: 'Ibu mencatat tinggi badan adik setiap bulan.' Mengapa dilakukan?",
+    "pilihan": {
+      "A": "Untuk mengetahui perkembangan",
+      "B": "Untuk menghukum",
+      "C": "Untuk mainan"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 64,
+    "pertanyaan": "Kita berolahraga karena...",
+    "pilihan": {
+      "A": "Menjaga tubuh sehat",
+      "B": "Agar cepat sakit",
+      "C": "Agar mengantuk"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 65,
+    "pertanyaan": "Cerita: 'Dian memanggil taksi online untuk pergi ke rumah nenek.' Ia menggunakan...",
+    "pilihan": {
+      "A": "Layanan transportasi",
+      "B": "Permainan",
+      "C": "Kue ulang tahun"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 66,
+    "pertanyaan": "Mengapa kita harus mengikat tali sepatu?",
+    "pilihan": {
+      "A": "Agar tidak tersandung",
+      "B": "Agar jatuh",
+      "C": "Agar sepatu terbang"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 67,
+    "pertanyaan": "Cerita: 'Fauzan membaca buku di perpustakaan.' Di mana Fauzan berada?",
+    "pilihan": {
+      "A": "Perpustakaan",
+      "B": "Kolam renang",
+      "C": "Bandara"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 68,
+    "pertanyaan": "Poster biasanya digunakan untuk...",
+    "pilihan": {
+      "A": "Menyampaikan informasi",
+      "B": "Membuat kebisingan",
+      "C": "Menghapus tulisan"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 69,
+    "pertanyaan": "Cerita: 'Ayah mencuci mobil pada hari Minggu.' Mengapa mobil dicuci?",
+    "pilihan": {
+      "A": "Agar bersih",
+      "B": "Agar rusak",
+      "C": "Agar kotor"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 70,
+    "pertanyaan": "Kita menyiram tanaman karena...",
+    "pilihan": {
+      "A": "Tanaman butuh air",
+      "B": "Tanaman ingin mendengar musik",
+      "C": "Tanaman ingin bermain"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 71,
+    "pertanyaan": "Cerita: 'Rara mengikat rambutnya agar tidak panas.' Apa fungsi mengikat rambut?",
+    "pilihan": {
+      "A": "Agar rapi",
+      "B": "Agar kusut",
+      "C": "Agar menutupi mata"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 72,
+    "pertanyaan": "Sebelum minum obat, kita harus...",
+    "pilihan": {
+      "A": "Membaca aturan pakai",
+      "B": "Memakan permen",
+      "C": "Tidur dulu"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 73,
+    "pertanyaan": "Cerita: 'Toni membantu ibu membawa belanjaan.' Sikap Toni adalah...",
+    "pilihan": {
+      "A": "Mengganggu",
+      "B": "Ringan tangan",
+      "C": "Pemalas"
+    },
+    "jawaban": "B"
+  },
+  {
+    "id": 74,
+    "pertanyaan": "Kita menggunakan penghapus untuk...",
+    "pilihan": {
+      "A": "Menghapus tulisan salah",
+      "B": "Menggambar pelangi",
+      "C": "Menggoreng telur"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 75,
+    "pertanyaan": "Cerita: 'Reno dan teman-temannya piknik di taman.' Apa kegiatan mereka?",
+    "pilihan": {
+      "A": "Piknik",
+      "B": "Menjahit",
+      "C": "Belanja"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 76,
+    "pertanyaan": "Mengapa kita harus menyikat gigi?",
+    "pilihan": {
+      "A": "Agar gigi bersih",
+      "B": "Agar gigi cepat rusak",
+      "C": "Agar gigi hilang"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 77,
+    "pertanyaan": "Cerita: 'Kue cokelat itu habis dimakan oleh Adik.' Apa yang dilakukan Adik?",
+    "pilihan": {
+      "A": "Memakannya",
+      "B": "Menjualnya",
+      "C": "Menggambar"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 78,
+    "pertanyaan": "Ketika membaca jam, jarum panjang menunjukkan...",
+    "pilihan": {
+      "A": "Menit",
+      "B": "Detik",
+      "C": "Jam"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 79,
+    "pertanyaan": "Cerita: 'Ari membeli es krim yang cepat meleleh.' Es krim meleleh karena...",
+    "pilihan": {
+      "A": "Cuaca panas",
+      "B": "Cuaca dingin",
+      "C": "Tidak berwarna"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 80,
+    "pertanyaan": "Kita belajar di sekolah untuk...",
+    "pilihan": {
+      "A": "Mendapat ilmu",
+      "B": "Tidur siang",
+      "C": "Berlari-lari"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 81,
+    "pertanyaan": "Cerita: 'Jono membeli sekotak pensil warna baru.' Barang yang ia beli digunakan untuk...",
+    "pilihan": {
+      "A": "Mewarnai",
+      "B": "Makan",
+      "C": "Mencuci piring"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 82,
+    "pertanyaan": "Mengapa kita harus datang tepat waktu?",
+    "pilihan": {
+      "A": "Agar tidak terlambat",
+      "B": "Agar dimarahi",
+      "C": "Agar tidur"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 83,
+    "pertanyaan": "Cerita: 'Dinda menutup buku setelah selesai membaca.' Mengapa ia menutup buku?",
+    "pilihan": {
+      "A": "Karena sudah selesai",
+      "B": "Agar buku hilang",
+      "C": "Agar buku basah"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 84,
+    "pertanyaan": "Kita memakai sepatu saat ke sekolah untuk...",
+    "pilihan": {
+      "A": "Melindungi kaki",
+      "B": "Membuat kaki basah",
+      "C": "Berbaring"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 85,
+    "pertanyaan": "Cerita: 'Fika mengisi botol minum dengan air.' Apa tujuan Fika?",
+    "pilihan": {
+      "A": "Agar bisa minum",
+      "B": "Agar botol berat",
+      "C": "Agar botol kosong"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 86,
+    "pertanyaan": "Kita belajar membaca agar...",
+    "pilihan": {
+      "A": "Dapat memahami tulisan",
+      "B": "Dapat tidur",
+      "C": "Dapat berlari"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 87,
+    "pertanyaan": "Cerita: 'Ibu menggunakan blender untuk membuat jus jeruk.' Alat yang digunakan adalah...",
+    "pilihan": {
+      "A": "Blender",
+      "B": "Kipas",
+      "C": "Tas"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 88,
+    "pertanyaan": "Mengapa kita harus makan sayur?",
+    "pilihan": {
+      "A": "Untuk kesehatan",
+      "B": "Untuk tidur",
+      "C": "Untuk berteriak"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 89,
+    "pertanyaan": "Cerita: 'Bayu mematikan keran air setelah selesai.' Apa nilai baiknya?",
+    "pilihan": {
+      "A": "Menghemat air",
+      "B": "Memboroskan air",
+      "C": "Membuat banjir"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 90,
+    "pertanyaan": "Ketika membaca buku tebal, kita bisa menggunakan...",
+    "pilihan": {
+      "A": "Pembatas buku",
+      "B": "Selotip",
+      "C": "Penghapus"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 91,
+    "pertanyaan": "Cerita: 'Lala mengambil jaket karena cuaca dingin.' Apa fungsi jaket?",
+    "pilihan": {
+      "A": "Menghangatkan tubuh",
+      "B": "Mendinginkan tubuh",
+      "C": "Membasahi tubuh"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 92,
+    "pertanyaan": "Sebelum tidur, kita sebaiknya...",
+    "pilihan": {
+      "A": "Cuci muka",
+      "B": "Main kembang api",
+      "C": "Lari-lari"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 93,
+    "pertanyaan": "Cerita: 'Riko menyiram bunga yang mulai layu.' Bunga layu karena...",
+    "pilihan": {
+      "A": "Kurang air",
+      "B": "Kebanyakan warna",
+      "C": "Terlalu banyak coklat"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 94,
+    "pertanyaan": "Mengapa kita harus mengikuti aturan?",
+    "pilihan": {
+      "A": "Agar hidup tertib",
+      "B": "Agar kacau",
+      "C": "Agar berkelahi"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 95,
+    "pertanyaan": "Cerita: 'Doni melihat tulisan \"Awas licin\" di lantai supermarket.' Apa makna tulisan itu?",
+    "pilihan": {
+      "A": "Harus berhati-hati",
+      "B": "Harus berlari",
+      "C": "Harus tidur"
+    },
+    "jawaban": "A"
+  },
+
+  {
+    "id": 96,
+    "pertanyaan": "Kita mengucapkan terima kasih ketika...",
+    "pilihan": {
+      "A": "Mendapat bantuan",
+      "B": "Sedang tidur",
+      "C": "Membuka pintu"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 97,
+    "pertanyaan": "Cerita: 'Adi membaca buku yang berisi kumpulan resep.' Buku tersebut adalah...",
+    "pilihan": {
+      "A": "Buku masak",
+      "B": "Buku komik",
+      "C": "Buku puisi"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 98,
+    "pertanyaan": "Saat mengerjakan PR, kita harus...",
+    "pilihan": {
+      "A": "Fokus",
+      "B": "Tidur",
+      "C": "Berlari"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 99,
+    "pertanyaan": "Cerita: 'Nina menemukan dompet orang lain dan mengembalikannya.' Sikap Nina adalah...",
+    "pilihan": {
+      "A": "Jujur",
+      "B": "Pembohong",
+      "C": "Sombong"
+    },
+    "jawaban": "A"
+  },
+  {
+    "id": 100,
+    "pertanyaan": "Kita memakai jam tangan agar...",
+    "pilihan": {
+      "A": "Bisa melihat waktu",
+      "B": "Bisa makan",
+      "C": "Bisa tidur lebih cepat"
+    },
+    "jawaban": "A"
+  }
+]

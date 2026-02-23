@@ -1,0 +1,4 @@
+sample_id,label,points,valid,gesture_name
+1,left,16142,True,KIRI
+2,right,22367,True,KANAN
+3,up,22639,True,ATAS

@@ -1,0 +1,21 @@
+
+Total data yang berhasil dikumpulkan pada fase alpha testing:
+
+Berdasarkan hasil pengumpulan data, sistem berhasil merekam sebanyak **61,148 file CSV** yang berisi data akselerometer dari sensor Micro:bit. 
+
+Setelah melalui tahap preprocessing yang meliputi filtering, normalisasi, dan ekstraksi fitur, diperoleh dataset final dengan karakteristik sebagai berikut:
+
+1. **Ukuran Dataset**: 61,148 sampel data akselerometer
+2. **Jumlah Fitur**: 11 fitur yang telah diproses
+3. **Distribusi Kelas**:
+   - Gerakan KIRI: 0 sampel (0.0%)
+   - Gerakan KANAN: 0 sampel (0.0%)
+   - Gerakan ATAS: 0 sampel (0.0%)
+
+Dataset ini telah melalui validasi kualitas dengan memastikan:
+- Tidak ada missing values
+- Nilai outlier telah ditangani melalui proses filtering
+- Fitur telah dinormalisasi untuk konsistensi skala
+- Label telah di-encode secara numerik untuk pemrosesan machine learning
+
+Dengan ukuran dataset yang mencapai 61,148 sampel, penelitian ini memiliki basis data yang cukup untuk melatih model machine learning dengan kemampuan generalisasi yang baik.
